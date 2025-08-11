@@ -1,0 +1,8 @@
+cmake
+dlib
+face_recognition
+face_recognition_models
+opencv-python
+numpy
+pandas
+# pip3 install setuptools
